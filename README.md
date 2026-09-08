@@ -1,3 +1,5 @@
+## Author
+- **MATRIX** - [MATRIX GitHub Profile Link](https://github.com/Rajveer8998)
 # 🏙️ CivicWatch - Pothole & Civic Issue Reporter with Map View
 
 A modern, responsive, and feature-rich civic issue reporting web application designed for hackathons. It allows citizens to report public infrastructure hazards (potholes, garbage dumps, broken streetlights, water leaks, traffic signals, fallen trees) with photo uploads, live GPS coordinates, status tracking timelines, and an interactive shared map.
