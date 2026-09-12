@@ -1,6 +1,6 @@
 /**
  * ==============================================================================
- * CivicPulse - Modular API Service & Data Layer
+ * CivicWatch - Modular API Service & Data Layer
  * ==============================================================================
  * This service handles all data fetching, persistence, and state updates.
  * - Out of the box: Uses a persistent LocalStorage mock database with realistic delay.
