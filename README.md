@@ -94,7 +94,9 @@ Placeholders are pre-defined in `APP_CONFIG.API_KEYS`:
 - `AI_VISION_API_KEY`: For attaching Google Gemini Vision API to auto-classify pothole severity from photos.
 
 ---
-- **Kaushhy** - [GitHub Profile Link](https://github.com/kaushyy)
+## Contributors
+* [@kaushyy](https://github.com/kaushyy) - Rohan Kaushik
+
 
 ## 📁 File Structure
 
