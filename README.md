@@ -39,7 +39,8 @@ Built with clean **HTML5, CSS3, and modern Vanilla JavaScript** with **zero buil
    - **Dark & Light Mode** toggle with instant localStorage persistence.
    - Fully responsive for mobile, tablet, and desktop split-view.
 
----
+--- 
+@kaushyy
 
 ## 🚀 How to Run
 
