@@ -40,7 +40,7 @@ Built with clean **HTML5, CSS3, and modern Vanilla JavaScript** with **zero buil
    - Fully responsive for mobile, tablet, and desktop split-view.
 
 --- 
-@kaushyy
+
 
 ## 🚀 How to Run
 
@@ -94,6 +94,7 @@ Placeholders are pre-defined in `APP_CONFIG.API_KEYS`:
 - `AI_VISION_API_KEY`: For attaching Google Gemini Vision API to auto-classify pothole severity from photos.
 
 ---
+- **Kaushhy** - [GitHub Profile Link](https://github.com/kaushyy)
 
 ## 📁 File Structure
 
