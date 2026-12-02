@@ -21,7 +21,7 @@ const APP_CONFIG = {
   // Choose your storage backend: 'local' (Browser localStorage) | 'rest_api' | 'supabase' | 'firebase'
   DATA_STORAGE_TYPE: 'local',
 
-  // REST API Endpoints (e.g. Node.js Express, Python FastAPI / Flask, Django)
+  // REST API Endpoints (e.g. Node.js Express, Python FastAPI / Flask, Django,)
   BACKEND_API: {
     ENABLED: false, // Set to true when your backend server is running
     BASE_URL: "http://localhost:8000/api/v1", // Replace with your live backend URL
